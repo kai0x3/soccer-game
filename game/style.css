@@ -1,0 +1,129 @@
+/* Lantern Derby page styling: a dark stand around a centred canvas,
+   and the gold-and-teal setup card that floats over the pitch. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #070b16;
+  color: #f4f7ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  position: relative;
+  width: min(1280px, 100vw);
+  margin: 0 auto;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1020;
+}
+
+#menu {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  transform: translate(-50%, -50%);
+  width: 430px;
+  max-width: 92%;
+  background: rgba(8, 12, 24, 0.93);
+  border: 2px solid #ffd257;
+  border-radius: 14px;
+  padding: 22px 26px 18px;
+  text-align: center;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+#menu.hidden {
+  display: none;
+}
+
+#menu h1 {
+  margin: 0 0 2px;
+  font-size: 34px;
+  letter-spacing: 3px;
+  color: #ffd257;
+}
+
+#menu .versus {
+  margin: 0 0 8px;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+#menu .versus .rovers {
+  color: #2fe0cd;
+}
+
+#menu .versus .ember {
+  color: #ff8d80;
+}
+
+#menu .tagline {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #c4cfe8;
+}
+
+#menu label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e8edfb;
+}
+
+#menu select {
+  flex: 1;
+  padding: 7px 9px;
+  border-radius: 8px;
+  border: 1px solid #3c4a74;
+  background: #131d38;
+  color: #f4f7ff;
+  font-size: 14px;
+}
+
+#menu button#start {
+  margin: 14px 0 10px;
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #131a05;
+  background: linear-gradient(180deg, #ffe07a, #ffc93c);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#menu button#start:hover {
+  filter: brightness(1.07);
+}
+
+#menu .controls {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #aebadd;
+  text-align: left;
+}
+
+#menu .controls b {
+  color: #f4f7ff;
+}

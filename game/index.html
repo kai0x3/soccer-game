@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Derby — Lantern Rovers v Ember City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <section id="menu" aria-label="Match setup">
+    <h1>LANTERN DERBY</h1>
+    <p class="versus"><span class="rovers">Lantern Rovers</span> v <span class="ember">Ember City</span></p>
+    <p class="tagline">A floodlit 7-a-side derby under the harbour lights. Shape the move,
+      pick the pass, bend the shot — and hear the Lantern end sing.</p>
+    <label>Difficulty
+      <select id="difficulty"></select>
+    </label>
+    <label>Match length
+      <select id="length"></select>
+    </label>
+    <button id="start" type="button">Kick Off</button>
+    <ul class="controls">
+      <li><b>Move</b> WASD / arrow keys</li>
+      <li><b>Pass</b> J &nbsp;·&nbsp; <b>Shoot</b> hold K, release to fire</li>
+      <li><b>Sprint</b> Shift (watch the stamina bar)</li>
+      <li><b>Switch player</b> Space &nbsp;·&nbsp; <b>Tackle</b> J close in &nbsp;·&nbsp; <b>Slide</b> K</li>
+      <li><b>Pause</b> P &nbsp;·&nbsp; <b>Sound</b> M</li>
+    </ul>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
